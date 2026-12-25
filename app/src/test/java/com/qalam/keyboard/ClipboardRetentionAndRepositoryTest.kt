@@ -100,7 +100,7 @@ class ClipboardRetentionAndRepositoryTest {
                 )
             )
         }
-        // 35 unpinned items: IDs 10..14 are >= 48h old (oldest first), IDs 15..44 are recent
+        // 35 unpinned items: IDs 10..14 are >= 48h old (55h..51h old, oldest first), IDs 15..44 are recent
         for (i in 10..14) {
             entries.add(
                 ClipboardEntryEntity(
@@ -109,7 +109,7 @@ class ClipboardRetentionAndRepositoryTest {
                     contentHash = "ho$i",
                     contentType = "TEXT",
                     isPinned = false,
-                    createdAt = now - (60L - i) * 3600_000L,
+                    createdAt = now - (65L - i) * 3600_000L,
                     updatedAt = now
                 )
             )
