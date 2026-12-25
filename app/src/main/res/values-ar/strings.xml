@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لوحة مفاتيح قلم</string>
+    <string name="ime_name">لوحة مفاتيح قلم (عربي/إنجليزي)</string>
+    <string name="subtype_arabic">العربية</string>
+    <string name="subtype_english">الإنجليزية (الولايات المتحدة)</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_settings">فتح الإعدادات</string>
+    <string name="cd_clipboard">إظهار أو إخفاء الحافظة</string>
+    <string name="cd_toggle_extra_keys">إظهار أو إخفاء صف المفاتيح الإضافية الدائم</string>
+    <string name="cd_switch_language">تبديل اللغة</string>
+    <string name="cd_toggle_theme">تبديل المظهر</string>
+    <string name="cd_hide_keyboard">إخفاء لوحة المفاتيح</string>
+
+    <!-- Screen titles -->
+    <string name="title_keyboard_settings">إعدادات لوحة المفاتيح</string>
+    <string name="title_clipboard_manager">مدير الحافظة</string>
+    <string name="title_dictionary_manager">مدير القواميس</string>
+    <string name="title_personal_vocabulary">المفردات الشخصية</string>
+    <string name="title_prediction_settings">التنبؤ والتعلم</string>
+    <string name="title_extra_keys_settings">صف المفاتيح الإضافية</string>
+    <string name="title_theme_settings">المظهر والألوان</string>
+    <string name="title_privacy_settings">الخصوصية والأمان</string>
+    <string name="title_about">حول لوحة مفاتيح قلم</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_subtitle">لوحة مفاتيح عربية وإنجليزية تعمل دون إنترنت</string>
+    <string name="status_enabled">لوحة المفاتيح مفعّلة في إعدادات النظام</string>
+    <string name="status_not_enabled">لوحة المفاتيح غير مفعّلة بعد</string>
+    <string name="status_active">لوحة مفاتيح قلم هي اللوحة النشطة</string>
+    <string name="status_not_active">لوحة مفاتيح قلم غير مختارة كلوحة افتراضية</string>
+    <string name="btn_enable_keyboard">تفعيل لوحة المفاتيح</string>
+    <string name="btn_select_keyboard">اختيار لوحة المفاتيح</string>
+    <string name="test_input_hint">اضغط هنا لتجربة لوحة مفاتيح قلم…</string>
+    <string name="nav_section_settings">الميزات والإعدادات</string>
+    <string name="desc_keyboard_settings">ارتفاع اللوحة، حجم الأزرار، الاهتزاز، الأصوات</string>
+    <string name="desc_clipboard_manager">العناصر المثبتة، البحث في السجل، سياسة الاحتفاظ</string>
+    <string name="desc_dictionary_manager">القواميس العربية والإنجليزية المدمجة دون إنترنت</string>
+    <string name="desc_personal_vocabulary">إضافة وتعديل وتثبيت وحذف الكلمات المتعلمة</string>
+    <string name="desc_prediction_settings">الاقتراحات، التصحيح التلقائي، التنبؤ بالكلمة التالية</string>
+    <string name="desc_extra_keys_settings">الصف الدائم، مفتاح ^، إعادة الترتيب والتخصيص</string>
+    <string name="desc_theme_settings">فاتح، داكن، أسود OLED، أو حسب النظام</string>
+    <string name="desc_privacy_settings">التشفير، استبعاد البيانات الحساسة، التحكم بالبيانات</string>
+    <string name="desc_about">الإصدار، التراخيص، المصادر، والتوافق</string>
+
+    <!-- Keyboard Settings -->
+    <string name="pref_keyboard_height">ارتفاع لوحة المفاتيح</string>
+    <string name="pref_key_size">حجم خط الأزرار</string>
+    <string name="pref_vibration">الاهتزاز عند الضغط</string>
+    <string name="pref_vibration_strength">قوة الاهتزاز (مللي ثانية)</string>
+    <string name="pref_key_sound">صوت نقر المفاتيح</string>
+    <string name="pref_default_language">اللغة الافتراضية</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">الإنجليزية</string>
+    <string name="lang_system">حسب النظام</string>
+    <string name="pref_app_language">لغة واجهة التطبيق</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_panel_title">سجل الحافظة</string>
+    <string name="clipboard_disabled_hint">تم تعطيل سجل الحافظة من إعدادات الخصوصية.</string>
+    <string name="clipboard_empty">لا توجد عناصر محفوظة في الحافظة بعد.</string>
+    <string name="section_pinned">مثبتة</string>
+    <string name="section_recent">الأحدث</string>
+    <string name="action_manage">إدارة</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_pin">تثبيت</string>
+    <string name="action_unpin">إلغاء التثبيت</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_move_up">لأعلى</string>
+    <string name="action_move_down">لأسفل</string>
+    <string name="action_clear_unpinned">مسح غير المثبتة</string>
+    <string name="action_clear_all">مسح الكل</string>
+    <string name="action_multi_select">تحديد متعدد</string>
+    <string name="action_delete_selected">حذف المحدد (%1$d)</string>
+    <string name="search_clipboard_hint">ابحث في سجل الحافظة…</string>
+    <string name="confirm_clear_all_title">مسح جميع عناصر الحافظة؟</string>
+    <string name="confirm_clear_all_msg">سيتم حذف جميع العناصر المثبتة وغير المثبتة نهائياً.</string>
+    <string name="confirm_clear_unpinned_title">مسح العناصر غير المثبتة؟</string>
+    <string name="confirm_clear_unpinned_msg">ستبقى العناصر المثبتة محفوظة وآمنة.</string>
+    <string name="toast_copied">تم النسخ إلى الحافظة</string>
+    <string name="toast_deleted">تم الحذف</string>
+    <string name="toast_saved">تم الحفظ</string>
+    <string name="dialog_add_clip_title">إضافة عنصر للحافظة</string>
+    <string name="dialog_edit_clip_title">تعديل عنصر الحافظة</string>
+    <string name="dialog_text_hint">أدخل النص…</string>
+
+    <!-- Dictionary & Vocabulary -->
+    <string name="dict_offline_badge">100% دون إنترنت • مدمج داخل التطبيق</string>
+    <string name="dict_words_count">%1$,d كلمة مفهرسة</string>
+    <string name="dict_source_label">المصدر: %1$s</string>
+    <string name="dict_license_label">الترخيص: %1$s</string>
+    <string name="dict_search_hint">جرّب البحث بالبادئة في القواميس…</string>
+    <string name="dict_no_matches">لم يتم العثور على كلمات مطابقة.</string>
+    <string name="vocab_empty">لا توجد كلمات شخصية أو متعلمة بعد.</string>
+    <string name="vocab_search_hint">ابحث في المفردات الشخصية…</string>
+    <string name="vocab_add_title">إضافة كلمة شخصية</string>
+    <string name="vocab_edit_title">تعديل كلمة شخصية</string>
+    <string name="vocab_clear_all">مسح المفردات المتعلمة</string>
+    <string name="vocab_clear_confirm_title">مسح المفردات المتعلمة؟</string>
+    <string name="vocab_clear_confirm_msg">لن تتأثر القواميس العربية والإنجليزية المدمجة.</string>
+    <string name="vocab_stats">التكرار: %1$d • %2$s</string>
+
+    <!-- Prediction -->
+    <string name="pref_suggestions_enabled">اقتراحات الكلمات الفورية</string>
+    <string name="pref_next_word_enabled">التنبؤ بالكلمة التالية</string>
+    <string name="pref_autocorrect_enabled">التصحيح التلقائي</string>
+    <string name="pref_learning_enabled">التعلم المحلي الشخصي</string>
+    <string name="pred_protection_note">الحماية التقنية فعّالة دائماً: لا يتم استبدال أوامر لينكس، الروابط، مسارات الملفات، الخيارات، أو المعرفات البرمجية تلقائياً. لا يتم التعلم من حقول كلمات المرور أو الحقول المحمية بـ IME_FLAG_NO_PERSONALIZED_LEARNING.</string>
+
+    <!-- Extra keys -->
+    <string name="pref_extra_keys_enabled">تفعيل صف المفاتيح الإضافية الدائم</string>
+    <string name="pref_extra_keys_desc">يبقى مفعّلاً بعد إخفاء اللوحة، تبديل التطبيقات، إعادة التشغيل، وإعادة تشغيل الجهاز حتى تقوم بتعطيله يدوياً.</string>
+    <string name="pref_caret_value">قيمة مفتاح (^)</string>
+    <string name="btn_add_custom_key">إضافة مفتاح مخصص</string>
+    <string name="btn_restore_defaults">استعادة التخطيط الافتراضي</string>
+    <string name="dialog_add_key_title">إضافة مفتاح إضافي مخصص</string>
+    <string name="dialog_key_label_hint">اسم المفتاح (مثال: | أو /)</string>
+    <string name="dialog_key_value_hint">النص المراد إدراجه</string>
+    <string name="extra_keys_compat_note">ترسل مفاتيح Esc وHome وEnd وTab والأسهم وCtrl وAlt أحداث Android KeyEvent حقيقية مع حالات التعديل. نقرة واحدة تفعّل Ctrl/Alt للضغطة التالية؛ الضغط المطوّل يثبّت المفتاح؛ والضغط مجدداً على مفتاح مثبّت يلغي تثبيته. ملاحظة: يعتمد دعم الاختصارات على طريقة تعامل كل تطبيق أو طرفية مع أحداث المفاتيح.</string>
+
+    <!-- Theme -->
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">المظهر الفاتح</string>
+    <string name="theme_dark">المظهر الداكن</string>
+    <string name="theme_oled">المظهر الأسود OLED</string>
+    <string name="theme_preview_label">تُطبَّق تغييرات المظهر فوراً على تطبيق الإعدادات ولوحة المفاتيح.</string>
+
+    <!-- Privacy -->
+    <string name="pref_clipboard_history_enabled">تفعيل سجل الحافظة</string>
+    <string name="pref_clipboard_max_unpinned">الحد الأقصى للعناصر غير المثبتة</string>
+    <string name="pref_clipboard_retention_hours">مدة الاحتفاظ (بالساعات)</string>
+    <string name="btn_run_cleanup_now">تنفيذ التنظيف الآن</string>
+    <string name="toast_cleanup_result">تم التنظيف: حُذف %1$d عنصر</string>
+    <string name="privacy_policy_summary">• يعمل دون إنترنت 100%: لا يطلب التطبيق إذن INTERNET.\n• يتم تشفير محتوى الحافظة باستخدام Android Keystore (AES-256-GCM).\n• العناصر المثبتة في الحافظة لا تُحذف تلقائياً أبداً.\n• سياسة الاحتفاظ الافتراضية: الاحتفاظ بـ 30 عنصراً غير مثبت؛ وعند تجاوز 30 يُحذف الأقدم الذي مرّ عليه 48 ساعة على الأقل.\n• لا يتم حفظ أو تعلم كلمات المرور أو العناصر الحساسة (EXTRA_IS_SENSITIVE) أو حقول IME_FLAG_NO_PERSONALIZED_LEARNING.\n• قيود أندرويد على الحافظة: يمنع أندرويد 10+ مراقبة الحافظة في الخلفية؛ تقرأ لوحة قلم فقط العناصر المتاحة عند النشاط ووفقاً لإذن النظام.</string>
+
+    <!-- About -->
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_description">لوحة مفاتيح قلم هي لوحة مفاتيح عربية وإنجليزية أصلية ومفتوحة المصدر لنظام أندرويد، مصممة للسرعة والخصوصية والعمل الكامل دون إنترنت مع مفاتيح إضافية مناسبة للطرفيات.</string>
+    <string name="about_licenses_title">مصادر القواميس والتراخيص</string>
+    <string name="about_licenses_body">القواميس العربية والإنجليزية المدمجة مشتقة من مشروع hermitdave/FrequencyWords (مجموعة OpenSubtitles 2018) بموجب ترخيص MIT.\nCopyright (c) 2016 Hermit Dave.\nتمت إضافة مفردات عربية وأسماء ومصطلحات تقنية تكميلية بواسطة لوحة مفاتيح قلم.</string>
+    <string name="about_compat_title">ملاحظات توافق أندرويد</string>
+    <string name="about_compat_body">• يتطلب أندرويد 8.0 (API 26) أو أحدث؛ ومُجمّع مقابل API 35.\n• لا يتطلب صلاحيات الروت.\n• يعتمد قبول اختصارات Ctrl/Alt ومفاتيح التنقل على التطبيق المستقبل.</string>
+</resources>

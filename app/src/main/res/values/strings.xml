@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qalam Keyboard</string>
+    <string name="ime_name">Qalam Keyboard (AR/EN)</string>
+    <string name="subtype_arabic">Arabic</string>
+    <string name="subtype_english">English (US)</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_clipboard">Toggle clipboard history</string>
+    <string name="cd_toggle_extra_keys">Toggle persistent extra keys row</string>
+    <string name="cd_switch_language">Switch language</string>
+    <string name="cd_toggle_theme">Toggle theme</string>
+    <string name="cd_hide_keyboard">Hide keyboard</string>
+
+    <!-- Screen titles -->
+    <string name="title_keyboard_settings">Keyboard Settings</string>
+    <string name="title_clipboard_manager">Clipboard Manager</string>
+    <string name="title_dictionary_manager">Dictionary Manager</string>
+    <string name="title_personal_vocabulary">Personal Vocabulary</string>
+    <string name="title_prediction_settings">Prediction &amp; Learning</string>
+    <string name="title_extra_keys_settings">Extra Keys Row</string>
+    <string name="title_theme_settings">Theme &amp; Appearance</string>
+    <string name="title_privacy_settings">Privacy &amp; Security</string>
+    <string name="title_about">About Qalam Keyboard</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_subtitle">Offline Arabic &amp; English Android Keyboard</string>
+    <string name="status_enabled">Keyboard enabled in system settings</string>
+    <string name="status_not_enabled">Keyboard is not enabled yet</string>
+    <string name="status_active">Qalam Keyboard is active</string>
+    <string name="status_not_active">Qalam Keyboard is not selected as default</string>
+    <string name="btn_enable_keyboard">Enable Keyboard</string>
+    <string name="btn_select_keyboard">Select Keyboard</string>
+    <string name="test_input_hint">Tap here to test Qalam Keyboard…</string>
+    <string name="nav_section_settings">Features &amp; Settings</string>
+    <string name="desc_keyboard_settings">Layout height, key size, vibration, key sounds</string>
+    <string name="desc_clipboard_manager">Pinned items, history search, retention policy</string>
+    <string name="desc_dictionary_manager">Built-in offline Arabic &amp; English dictionaries</string>
+    <string name="desc_personal_vocabulary">Add, edit, pin, or clear learned words</string>
+    <string name="desc_prediction_settings">Suggestions, autocorrect, next-word learning</string>
+    <string name="desc_extra_keys_settings">Persistent row, caret key, reorder &amp; customize</string>
+    <string name="desc_theme_settings">Light, Dark, OLED Dark, or follow system</string>
+    <string name="desc_privacy_settings">Encryption, sensitive exclusion, data controls</string>
+    <string name="desc_about">Version, licenses, attributions, compatibility</string>
+
+    <!-- Keyboard Settings -->
+    <string name="pref_keyboard_height">Keyboard Height</string>
+    <string name="pref_key_size">Key Text Size</string>
+    <string name="pref_vibration">Key Vibration</string>
+    <string name="pref_vibration_strength">Vibration Strength (ms)</string>
+    <string name="pref_key_sound">Key Click Sound</string>
+    <string name="pref_default_language">Default Language</string>
+    <string name="lang_arabic">Arabic</string>
+    <string name="lang_english">English</string>
+    <string name="lang_system">Follow System</string>
+    <string name="pref_app_language">App UI Language</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_panel_title">Clipboard History</string>
+    <string name="clipboard_disabled_hint">Clipboard history is disabled in Privacy Settings.</string>
+    <string name="clipboard_empty">No saved clipboard items yet.</string>
+    <string name="section_pinned">Pinned</string>
+    <string name="section_recent">Recent</string>
+    <string name="action_manage">Manage</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_move_up">Up</string>
+    <string name="action_move_down">Down</string>
+    <string name="action_clear_unpinned">Clear Unpinned</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_multi_select">Multi-select</string>
+    <string name="action_delete_selected">Delete Selected (%1$d)</string>
+    <string name="search_clipboard_hint">Search clipboard history…</string>
+    <string name="confirm_clear_all_title">Clear all clipboard items?</string>
+    <string name="confirm_clear_all_msg">This will permanently delete all pinned and unpinned clipboard history items.</string>
+    <string name="confirm_clear_unpinned_title">Clear unpinned items?</string>
+    <string name="confirm_clear_unpinned_msg">Pinned items will remain safe.</string>
+    <string name="toast_copied">Copied to clipboard</string>
+    <string name="toast_deleted">Deleted</string>
+    <string name="toast_saved">Saved</string>
+    <string name="dialog_add_clip_title">Add Clipboard Entry</string>
+    <string name="dialog_edit_clip_title">Edit Clipboard Entry</string>
+    <string name="dialog_text_hint">Enter text…</string>
+
+    <!-- Dictionary & Vocabulary -->
+    <string name="dict_offline_badge">100% Offline • Bundled in APK</string>
+    <string name="dict_words_count">%1$,d words indexed</string>
+    <string name="dict_source_label">Source: %1$s</string>
+    <string name="dict_license_label">License: %1$s</string>
+    <string name="dict_search_hint">Test prefix lookup in dictionaries…</string>
+    <string name="dict_no_matches">No matching words found.</string>
+    <string name="vocab_empty">No personal or learned words yet.</string>
+    <string name="vocab_search_hint">Search personal vocabulary…</string>
+    <string name="vocab_add_title">Add Personal Word</string>
+    <string name="vocab_edit_title">Edit Personal Word</string>
+    <string name="vocab_clear_all">Clear Learned Vocabulary</string>
+    <string name="vocab_clear_confirm_title">Clear learned vocabulary?</string>
+    <string name="vocab_clear_confirm_msg">Built-in Arabic and English dictionaries will not be affected.</string>
+    <string name="vocab_stats">Frequency: %1$d • %2$s</string>
+
+    <!-- Prediction -->
+    <string name="pref_suggestions_enabled">Real-time Word Suggestions</string>
+    <string name="pref_next_word_enabled">Next-word Prediction</string>
+    <string name="pref_autocorrect_enabled">Autocorrection</string>
+    <string name="pref_learning_enabled">Personalized Local Learning</string>
+    <string name="pred_protection_note">Technical protection is always active: Linux commands, URLs, file paths, flags, and code identifiers are never automatically replaced. Password fields and IME_FLAG_NO_PERSONALIZED_LEARNING fields are never learned.</string>
+
+    <!-- Extra keys -->
+    <string name="pref_extra_keys_enabled">Enable Persistent Extra Keys Row</string>
+    <string name="pref_extra_keys_desc">Stays enabled across keyboard dismissal, app switching, restart, and reboot until you disable it.</string>
+    <string name="pref_caret_value">Caret Key (^) Output</string>
+    <string name="btn_add_custom_key">Add Custom Key</string>
+    <string name="btn_restore_defaults">Restore Default Layout</string>
+    <string name="dialog_add_key_title">Add Custom Extra Key</string>
+    <string name="dialog_key_label_hint">Key label (e.g. | or /)</string>
+    <string name="dialog_key_value_hint">Text to insert</string>
+    <string name="extra_keys_compat_note">Esc, Home, End, Tab, arrows, Ctrl, and Alt send real Android KeyEvent messages with meta state flags. Single tap activates Ctrl/Alt for one keypress; long press locks the modifier; tapping a locked modifier unlocks it. Note: individual Android apps decide how they handle synthetic KeyEvents, so shortcut support varies by editor or terminal app.</string>
+
+    <!-- Theme -->
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Light Theme</string>
+    <string name="theme_dark">Dark Theme</string>
+    <string name="theme_oled">OLED Black Theme</string>
+    <string name="theme_preview_label">Theme changes apply immediately to both the settings app and keyboard view.</string>
+
+    <!-- Privacy -->
+    <string name="pref_clipboard_history_enabled">Enable Clipboard History</string>
+    <string name="pref_clipboard_max_unpinned">Max Unpinned Items</string>
+    <string name="pref_clipboard_retention_hours">Retention Period (Hours)</string>
+    <string name="btn_run_cleanup_now">Run Retention Cleanup Now</string>
+    <string name="toast_cleanup_result">Cleanup completed: %1$d items removed</string>
+    <string name="privacy_policy_summary">• 100% offline: no INTERNET permission requested.\n• Clipboard content is encrypted at rest using Android Keystore (AES-256-GCM).\n• Pinned clipboard items are never auto-deleted.\n• Default retention: keep up to 30 unpinned items; when above 30, remove oldest items at least 48 hours old.\n• Password fields, sensitive clipboard clips (EXTRA_IS_SENSITIVE), and IME_FLAG_NO_PERSONALIZED_LEARNING fields are never saved or learned.\n• Android clipboard restrictions: background clipboard monitoring is restricted on Android 10+; Qalam Keyboard only reads accessible clips when active and permitted by the OS.</string>
+
+    <!-- About -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">Qalam Keyboard is an original, open-source Arabic &amp; English Android keyboard designed for speed, privacy, offline reliability, and terminal-friendly extra keys.</string>
+    <string name="about_licenses_title">Dictionary Sources &amp; Licenses</string>
+    <string name="about_licenses_body">Built-in Arabic &amp; English frequency dictionaries are derived from hermitdave/FrequencyWords (OpenSubtitles 2018 corpus), distributed under the MIT License.\nCopyright (c) 2016 Hermit Dave.\nSupplemental everyday, Arabic name, and technical vocabulary added by Qalam Keyboard.</string>
+    <string name="about_compat_title">Android Compatibility Notes</string>
+    <string name="about_compat_body">• Requires Android 8.0 (API 26) or newer; compiled against API 35.\n• No root access required.\n• Synthetic Ctrl/Alt/navigation KeyEvent handling depends on the receiving app.</string>
+</resources>

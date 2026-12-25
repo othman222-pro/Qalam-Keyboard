@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized original pen-nib / keyboard glyph for Qalam Keyboard -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24L72,54L60,72H48L36,54L54,24z" />
+    <path
+        android:fillColor="#0F6CBD"
+        android:pathData="M54,44a4,4 0 1,0 0,8a4,4 0 1,0 0,-8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,76h40v6h-40z" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QalamKeyboard" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F6CBD</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#3B8DF2</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
