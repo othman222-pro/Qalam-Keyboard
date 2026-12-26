@@ -9,9 +9,16 @@
     <string name="cd_settings">فتح الإعدادات</string>
     <string name="cd_clipboard">إظهار أو إخفاء الحافظة</string>
     <string name="cd_toggle_extra_keys">إظهار أو إخفاء صف المفاتيح الإضافية الدائم</string>
+    <string name="cd_expand_extra_keys">توسيع مفاتيح الأدوات</string>
+    <string name="cd_collapse_extra_keys">إغلاق مفاتيح الأدوات</string>
     <string name="cd_switch_language">تبديل اللغة</string>
     <string name="cd_toggle_theme">تبديل المظهر</string>
     <string name="cd_hide_keyboard">إخفاء لوحة المفاتيح</string>
+    <string name="tab_clipboard">الحافظة</string>
+    <string name="tab_pinned">المثبتة</string>
+    <string name="tab_all">الكل</string>
+    <string name="action_return_keyboard">العودة للوحة المفاتيح</string>
+    <string name="toast_unpinned_cleared">تم مسح العناصر غير المثبتة</string>
 
     <!-- Screen titles -->
     <string name="title_keyboard_settings">إعدادات لوحة المفاتيح</string>

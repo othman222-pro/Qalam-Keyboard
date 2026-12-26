@@ -9,9 +9,16 @@
     <string name="cd_settings">Open settings</string>
     <string name="cd_clipboard">Toggle clipboard history</string>
     <string name="cd_toggle_extra_keys">Toggle persistent extra keys row</string>
+    <string name="cd_expand_extra_keys">Expand utility keys</string>
+    <string name="cd_collapse_extra_keys">Close utility keys</string>
     <string name="cd_switch_language">Switch language</string>
     <string name="cd_toggle_theme">Toggle theme</string>
     <string name="cd_hide_keyboard">Hide keyboard</string>
+    <string name="tab_clipboard">Clipboard</string>
+    <string name="tab_pinned">Pinned</string>
+    <string name="tab_all">All</string>
+    <string name="action_return_keyboard">Back to keyboard</string>
+    <string name="toast_unpinned_cleared">Unpinned items cleared</string>
 
     <!-- Screen titles -->
     <string name="title_keyboard_settings">Keyboard Settings</string>

@@ -61,14 +61,15 @@ class KeyboardLayoutTest {
 
     @Test
     fun numbersAndSymbolsLayoutsContainExpectedKeys() {
-        val nums = KeyboardLayouts.getRows(KeyboardLanguage.ENGLISH, KeyboardMode.NUMBERS, ShiftState.OFF)
+        val nums = KeyboardLayouts.getRows(KeyboardLanguage.ENGLISH, KeyboardMode.SYMBOLS, ShiftState.OFF)
         val numLabels = nums.flatten().map { it.label }
         assertTrue(numLabels.contains("1"))
         assertTrue(numLabels.contains("0"))
-        assertTrue(nums.flatten().any { it.action == KeyAction.MODE_SYMBOLS })
+        assertTrue(nums.flatten().any { it.action == KeyAction.MODE_SYMBOLS2 })
+        assertTrue(nums.flatten().any { it.action == KeyAction.MODE_NUMPAD })
         assertTrue(nums.flatten().any { it.action == KeyAction.MODE_ALPHA })
 
-        val syms = KeyboardLayouts.getRows(KeyboardLanguage.ARABIC, KeyboardMode.SYMBOLS, ShiftState.OFF)
+        val syms = KeyboardLayouts.getRows(KeyboardLanguage.ARABIC, KeyboardMode.SYMBOLS2, ShiftState.OFF)
         val symLabels = syms.flatten().map { it.label }
         assertTrue(symLabels.contains("{"))
         assertTrue(symLabels.contains("}"))
